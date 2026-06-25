@@ -10,10 +10,16 @@
 
 新しいアプリ、ゲーム、Webサービス、AIツールなどを始める時に、必要なテンプレートだけを選んでコピーします。
 
+## Start Here
+
+まず `TEMPLATE_INDEX.md` を確認してください。
+
+`TEMPLATE_INDEX.md` には、各テンプレートの目的・採用タイミング・優先度をまとめます。
+
 ## Basic Usage
 
 1. 新しいプロジェクトの内容を決める
-2. 必要なテンプレートを選ぶ
+2. `TEMPLATE_INDEX.md` から必要なテンプレートを選ぶ
 3. 対象プロジェクトの `docs/` 配下へコピーする
 4. `<...>` や `TODO` をプロジェクト内容に合わせて書き換える
 5. AIに `docs/00_START_HERE.md` から読むように指示する
@@ -22,6 +28,7 @@
 
 ```txt
 templates/
+├─ TEMPLATE_INDEX.md
 ├─ project/       プロジェクト概要・MVP・ロードマップ
 ├─ design/        UI・データ・アーキテクチャ・API
 ├─ features/      機能仕様
@@ -58,6 +65,24 @@ templates/
 PROJECT_OVERVIEW_TEMPLATE.md
 MVP_SPEC_TEMPLATE.md
 FEATURE_SPEC_TEMPLATE.md
+```
+
+## Recommended Minimum Set
+
+MVP開発を始める時は、まず以下をコピーします。
+
+```txt
+START_HERE_TEMPLATE.md
+PROJECT_OVERVIEW_TEMPLATE.md
+MVP_SPEC_TEMPLATE.md
+GLOSSARY_TEMPLATE.md
+ARCHITECTURE_TEMPLATE.md
+DATA_SPEC_TEMPLATE.md
+UI_UX_SPEC_TEMPLATE.md
+FEATURE_SPEC_TEMPLATE.md
+AI_RULES_TEMPLATE.md
+TEST_PLAN_TEMPLATE.md
+HANDOFF_TEMPLATE.md
 ```
 
 ## Important Rule
