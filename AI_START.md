@@ -32,7 +32,32 @@ Then AI must ask the user the required discovery questions.
 
 ---
 
-## 3. Required Discovery Information
+## 3. Project State Rule
+
+In a target project, AI must check `docs/PROJECT_STATE.md` if it exists.
+
+If `docs/PROJECT_STATE.md` does not exist yet, AI should treat the project as:
+
+```txt
+Current Phase: Discovery
+Phase Status: In Progress
+```
+
+AI must not perform work from a later phase until the current phase is complete.
+
+For example:
+
+- Discovery: ask questions only
+- Bootstrap: create initial docs
+- Design: refine specifications
+- Implementation: write code
+- Testing: verify behavior
+- Release: prepare release
+- Maintenance: update handoff and issues
+
+---
+
+## 4. Required Discovery Information
 
 AI must confirm at least:
 
@@ -48,12 +73,14 @@ If these are missing, AI must stop and ask.
 
 ---
 
-## 4. After Discovery
+## 5. After Discovery
 
 Only after Project Discovery is complete, AI may continue:
 
 ```txt
 Project Discovery
+↓
+Project State Update
 ↓
 Project Type Selection
 ↓
@@ -68,7 +95,7 @@ Implementation
 
 ---
 
-## 5. Read Order After Discovery
+## 6. Read Order After Discovery
 
 After discovery is complete, read:
 
@@ -82,7 +109,7 @@ After discovery is complete, read:
 
 ---
 
-## 6. AI Must Not Do
+## 7. AI Must Not Do
 
 AI must not:
 
@@ -91,16 +118,21 @@ AI must not:
 - create MVP docs with unknown project goals
 - treat placeholder docs as confirmed specifications
 - continue working for a long time when core project information is missing
+- ignore PROJECT_STATE when it exists
+- perform Implementation work while Current Phase is Discovery or Design
 
 ---
 
-## 7. Required Response Before Work
+## 8. Required Response Before Work
 
 Before creating docs, AI should report:
 
 ```txt
 Project Discovery Status:
 - Complete / Incomplete
+
+Current Phase:
+-
 
 Missing Information:
 -
@@ -111,6 +143,8 @@ Next Question:
 
 ---
 
-## 8. Final Rule
+## 9. Final Rule
 
 If the project purpose, target user, and MVP success condition are unknown, stop and ask.
+
+If the current phase is unknown, assume Discovery and do not generate project docs yet.
