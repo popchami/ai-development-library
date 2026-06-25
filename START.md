@@ -23,23 +23,42 @@ Use this library to:
 AI should read these files first:
 
 1. `README.md`
-2. `docs/LIBRARY_PHILOSOPHY.md`
-3. `docs/LIBRARY_ARCHITECTURE.md`
-4. `docs/PROJECT_BOOTSTRAP_GUIDE.md`
-5. `docs/PROJECT_SELECTION_GUIDE.md`
-6. `docs/TEMPLATE_SELECTION_GUIDE.md`
-7. `docs/AI_WORKFLOW.md`
+2. `docs/PROJECT_DISCOVERY.md`
+3. `docs/LIBRARY_PHILOSOPHY.md`
+4. `docs/LIBRARY_ARCHITECTURE.md`
+5. `docs/PROJECT_BOOTSTRAP_GUIDE.md`
+6. `docs/PROJECT_SELECTION_GUIDE.md`
+7. `docs/TEMPLATE_SELECTION_GUIDE.md`
+8. `docs/AI_WORKFLOW.md`
 
 Use `templates/TEMPLATE_INDEX.md` when selecting templates.
 
 ---
 
-## 3. Basic Workflow
+## 3. Project Discovery Rule
+
+Before generating any project-specific documents, AI must confirm the project purpose with the user.
+
+AI must ask and confirm at least these three items:
+
+1. What is this project?
+2. Who is it for?
+3. What should the MVP be able to do?
+
+If these items are unclear, AI must not generate docs with placeholder content.
+
+AI must stop and ask the user for the missing project purpose instead.
+
+---
+
+## 4. Basic Workflow
 
 When starting a new project, follow this flow:
 
 ```txt
-Project idea
+Project discovery
+↓
+Confirm project idea
 ↓
 Classify project type
 ↓
@@ -58,7 +77,7 @@ Start development
 
 ---
 
-## 4. Project Type Selection
+## 5. Project Type Selection
 
 Use `docs/PROJECT_SELECTION_GUIDE.md` to classify the project.
 
@@ -77,11 +96,11 @@ If multiple types apply, choose a primary type and add secondary types only when
 
 ---
 
-## 5. Template Selection
+## 6. Template Selection
 
 Use `docs/TEMPLATE_SELECTION_GUIDE.md` and `templates/TEMPLATE_INDEX.md`.
 
-When unsure, start with the Minimum MVP Set:
+When unsure, start with the Minimum MVP Set only after Project Discovery is complete:
 
 ```txt
 START_HERE.md
@@ -100,13 +119,15 @@ Do not add unnecessary templates at the beginning.
 
 ---
 
-## 6. AI Must Not Do
+## 7. AI Must Not Do
 
 AI must not:
 
+- generate project-specific docs before confirming the project purpose
 - add templates without purpose
 - create duplicate responsibilities
 - invent detailed requirements without user input
+- skip Project Discovery
 - skip MVP definition
 - start implementation before docs are ready
 - add project-specific secrets to this library
@@ -114,7 +135,7 @@ AI must not:
 
 ---
 
-## 7. Output Rule
+## 8. Output Rule
 
 When AI uses this library, report:
 
@@ -137,7 +158,7 @@ Next Actions:
 
 ---
 
-## 8. Source of Truth
+## 9. Source of Truth
 
 For this library:
 
@@ -151,8 +172,10 @@ For this library:
 
 ---
 
-## 9. Final Rule
+## 10. Final Rule
 
 The goal is not to create many documents.
 
 The goal is to create the minimum useful documentation set that lets AI and humans build the project correctly.
+
+Project Discovery must happen before document generation.
