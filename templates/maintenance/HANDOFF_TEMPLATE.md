@@ -17,13 +17,24 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 1. Current Status
+## 1. Project Phase
+
+| Item | Value |
+|---|---|
+| Current Phase | Discovery / Bootstrap / Design / Implementation / Testing / Release / Maintenance |
+| Phase Status | Not Started / In Progress / Blocked / Ready for Next Phase / Done |
+| Next Phase | Discovery / Bootstrap / Design / Implementation / Testing / Release / Maintenance |
+| Blocked By | <未解決事項 / None> |
+
+---
+
+## 2. Current Status
 
 <現在のプロジェクト状態を書く>
 
 ---
 
-## 2. Completed Work
+## 3. Completed Work
 
 - <完了した作業>
 - <完了した作業>
@@ -31,7 +42,7 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 3. In Progress
+## 4. In Progress
 
 | Task | Status | Notes |
 |---|---|---|
@@ -39,7 +50,7 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 4. Next Actions
+## 5. Next Actions
 
 次にやること。
 
@@ -49,7 +60,7 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 5. Changed Files
+## 6. Changed Files
 
 | File | Change |
 |---|---|
@@ -57,7 +68,7 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 6. Important Decisions
+## 7. Important Decisions
 
 | Decision | Reason | Related Document |
 |---|---|---|
@@ -65,7 +76,7 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 7. Known Issues
+## 8. Known Issues
 
 | Issue | Impact | Next Step |
 |---|---|---|
@@ -73,7 +84,7 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 8. Notes for Next AI
+## 9. Notes for Next AI
 
 次に作業するAIへの注意点。
 
@@ -83,11 +94,14 @@ AIは作業再開時に、このドキュメントを最初に確認します。
 
 ---
 
-## 9. AI Instructions
+## 10. AI Instructions
 
 AIは作業再開時、以下を守ること。
 
 - まずこのファイルを読む
+- PROJECT_STATE.md がある場合は必ず確認する
+- Current Phase と Next Phase を確認する
+- 現在フェーズ外の作業を勝手に始めない
 - 次に PROJECT_OVERVIEW と MVP_SPEC を確認する
 - 未完了作業を勝手に完了扱いにしない
 - 変更後はこのファイルを更新する
