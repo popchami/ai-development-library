@@ -1,164 +1,91 @@
 # START
 
-This is the first file AI should read when using AI Development Library.
+This is the human entry point for ADeL: AI Development Library.
 
-AI Development Library is a reusable framework for starting and managing AI-assisted development projects.
+If you are an AI assistant, read `AI_START.md` first.
 
 ---
 
-## 1. Purpose
+## 1. What is ADeL?
 
-Use this library to:
+ADeL is a reusable framework for AI-assisted development.
 
-- understand a new project
+It helps humans and AI:
+
+- clarify a project idea
+- avoid starting before the purpose is known
 - select the right templates
-- create initial project docs
-- guide AI-assisted development
-- avoid unnecessary or duplicated documents
+- create useful project docs
+- guide design, implementation, review, and handoff
 
 ---
 
-## 2. Read Order
+## 2. Important Rule
 
-AI should read these files first:
+ADeL starts with discovery, not document generation.
+
+Before project-specific docs are created, the project purpose, target user, and MVP success condition must be known.
+
+If these are unknown, AI must stop and ask questions.
+
+---
+
+## 3. Human Usage
+
+When starting a new project, tell AI:
+
+```txt
+This project will use ADeL.
+Read AI_START.md first.
+Do not generate project documents yet.
+Start with Project Discovery and ask me the required questions.
+```
+
+---
+
+## 4. Correct Flow
+
+```txt
+New repository
+↓
+Minimal README initialization
+↓
+Tell AI to use ADeL
+↓
+AI reads AI_START.md
+↓
+Project Discovery
+↓
+Project Type Selection
+↓
+Template Selection
+↓
+Docs Generation
+↓
+Design Review
+↓
+Implementation
+```
+
+---
+
+## 5. Core Files
+
+Humans can read these files to understand the library:
 
 1. `README.md`
-2. `docs/PROJECT_DISCOVERY.md`
-3. `docs/LIBRARY_PHILOSOPHY.md`
-4. `docs/LIBRARY_ARCHITECTURE.md`
+2. `AI_START.md`
+3. `docs/PROJECT_DISCOVERY.md`
+4. `docs/LIBRARY_PHILOSOPHY.md`
 5. `docs/PROJECT_BOOTSTRAP_GUIDE.md`
 6. `docs/PROJECT_SELECTION_GUIDE.md`
 7. `docs/TEMPLATE_SELECTION_GUIDE.md`
-8. `docs/AI_WORKFLOW.md`
-
-Use `templates/TEMPLATE_INDEX.md` when selecting templates.
-
----
-
-## 3. Project Discovery Rule
-
-Before generating any project-specific documents, AI must confirm the project purpose with the user.
-
-AI must ask and confirm at least these three items:
-
-1. What is this project?
-2. Who is it for?
-3. What should the MVP be able to do?
-
-If these items are unclear, AI must not generate docs with placeholder content.
-
-AI must stop and ask the user for the missing project purpose instead.
+8. `templates/TEMPLATE_INDEX.md`
+9. `docs/AI_WORKFLOW.md`
 
 ---
 
-## 4. Basic Workflow
-
-When starting a new project, follow this flow:
-
-```txt
-Project discovery
-↓
-Confirm project idea
-↓
-Classify project type
-↓
-Select required templates
-↓
-Copy templates into target docs/
-↓
-Remove _TEMPLATE from filenames
-↓
-Fill minimum required fields
-↓
-Validate docs
-↓
-Start development
-```
-
----
-
-## 5. Project Type Selection
-
-Use `docs/PROJECT_SELECTION_GUIDE.md` to classify the project.
-
-Common types:
-
-- Mobile App
-- Web Service
-- Game
-- AI Tool
-- Backend API
-- CLI Tool
-- Library
-- Documentation Project
-
-If multiple types apply, choose a primary type and add secondary types only when needed.
-
----
-
-## 6. Template Selection
-
-Use `docs/TEMPLATE_SELECTION_GUIDE.md` and `templates/TEMPLATE_INDEX.md`.
-
-When unsure, start with the Minimum MVP Set only after Project Discovery is complete:
-
-```txt
-START_HERE.md
-PROJECT_OVERVIEW.md
-MVP_SPEC.md
-ARCHITECTURE.md
-DATA_SPEC.md
-UI_UX_SPEC.md
-FEATURE_SPEC.md
-AI_RULES.md
-TEST_PLAN.md
-HANDOFF.md
-```
-
-Do not add unnecessary templates at the beginning.
-
----
-
-## 7. AI Must Not Do
-
-AI must not:
-
-- generate project-specific docs before confirming the project purpose
-- add templates without purpose
-- create duplicate responsibilities
-- invent detailed requirements without user input
-- skip Project Discovery
-- skip MVP definition
-- start implementation before docs are ready
-- add project-specific secrets to this library
-- make this library depend on one specific project
-
----
-
-## 8. Output Rule
-
-When AI uses this library, report:
-
-```txt
-Project Type:
--
-
-Selected Templates:
--
-
-Generated Docs Structure:
--
-
-Missing Decisions:
--
-
-Next Actions:
--
-```
-
----
-
-## 9. Source of Truth
+## 6. Source of Truth
 
 For this library:
 
@@ -172,7 +99,7 @@ For this library:
 
 ---
 
-## 10. Final Rule
+## 7. Final Rule
 
 The goal is not to create many documents.
 
