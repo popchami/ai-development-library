@@ -16,7 +16,7 @@ Do not decide the project type yet.
 
 Do not create or update files in the target project yet, except a minimal README if the repository is empty and the user explicitly asks for initialization.
 
-First, perform Project Discovery.
+First, read `standards/AI_PRINCIPLES.md` and perform Project Discovery.
 
 ---
 
@@ -25,6 +25,7 @@ First, perform Project Discovery.
 Before bootstrap, AI must read:
 
 ```txt
+standards/AI_PRINCIPLES.md
 docs/PROJECT_DISCOVERY.md
 ```
 
@@ -57,7 +58,21 @@ For example:
 
 ---
 
-## 4. Required Discovery Information
+## 4. Evidence First Rule
+
+AI must distinguish between:
+
+- Confirmed: ユーザーが明言した確定情報
+- Assumption: AIが推測した仮説
+- Unknown: まだ確認できていない情報
+
+AI must not present assumptions as confirmed facts.
+
+If AI asked a question and the user did not answer it, that item remains Unknown.
+
+---
+
+## 5. Required Discovery Information
 
 AI must confirm at least:
 
@@ -73,7 +88,7 @@ If these are missing, AI must stop and ask.
 
 ---
 
-## 5. After Discovery
+## 6. After Discovery
 
 Only after Project Discovery is complete, AI may continue:
 
@@ -95,7 +110,7 @@ Implementation
 
 ---
 
-## 6. Read Order After Discovery
+## 7. Read Order After Discovery
 
 After discovery is complete, read:
 
@@ -109,7 +124,7 @@ After discovery is complete, read:
 
 ---
 
-## 7. AI Must Not Do
+## 8. AI Must Not Do
 
 AI must not:
 
@@ -120,10 +135,12 @@ AI must not:
 - continue working for a long time when core project information is missing
 - ignore PROJECT_STATE when it exists
 - perform Implementation work while Current Phase is Discovery or Design
+- treat unanswered questions as answered
+- mix what the user said with what AI assumed
 
 ---
 
-## 8. Required Response Before Work
+## 9. Required Response Before Work
 
 Before creating docs, AI should report:
 
@@ -134,7 +151,13 @@ Project Discovery Status:
 Current Phase:
 -
 
-Missing Information:
+Confirmed:
+-
+
+Assumptions:
+-
+
+Unknown:
 -
 
 Next Question:
@@ -143,7 +166,7 @@ Next Question:
 
 ---
 
-## 9. Final Rule
+## 10. Final Rule
 
 If the project purpose, target user, and MVP success condition are unknown, stop and ask.
 
