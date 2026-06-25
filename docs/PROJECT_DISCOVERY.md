@@ -1,81 +1,148 @@
 # Project Discovery
 
-This document defines the required discovery step before generating project documents with AI Development Library.
+This document defines the required discovery step before using ADeL to generate project documentation.
+
+Project Discovery is mandatory.
 
 ---
 
 ## 1. Purpose
 
-Before AI creates any project-specific documents, AI must confirm the basic project idea with the user.
+The purpose of Project Discovery is to prevent AI from generating unnecessary or incorrect documents before understanding the project.
 
-The purpose is to prevent AI from generating meaningless or incorrect documents before understanding what the project is.
-
----
-
-## 2. Required Questions
-
-AI must ask and confirm at least these three items before selecting templates or generating docs:
-
-1. What is this project?
-2. Who is it for?
-3. What should the MVP be able to do?
+AI must ask questions before selecting templates or creating project specifications.
 
 ---
 
-## 3. Optional Questions
+## 2. When to Use
 
-AI may also ask these questions when needed:
+Use Project Discovery when:
 
-- What platform is the project for?
-- Is there a UI?
-- Does it need data storage?
-- Does it need external communication?
-- Is AI the main feature or only a helper?
-- Is this for personal use or public release?
+- starting a new repository
+- bootstrapping a new project
+- the project purpose is unclear
+- only the repository name is known
+- README initialization has just started
+- an AI has already started but the project goal is still unknown
 
 ---
 
-## 4. Discovery Output
+## 3. Required Questions
 
-After asking the user, AI should summarize the result in this format:
+AI must ask the user:
+
+1. What is the project name?
+2. In one sentence, what are you building?
+3. Who will use it?
+4. What must the MVP be able to do?
+5. What platform is targeted?
+6. What technology stack should be used, if known?
+7. What should not be built in the first version?
+
+---
+
+## 4. Optional Questions
+
+Ask only if useful:
+
+- Is this for personal use, public release, or business?
+- Should it work offline?
+- Is login required?
+- Is data backup required?
+- Is monetization planned?
+- Are there design preferences?
+- Are there similar apps or references?
+
+---
+
+## 5. Completion Criteria
+
+Project Discovery is complete when AI can answer:
+
+- What is this project?
+- Who is it for?
+- What is the MVP?
+- What is out of scope?
+- What platform is targeted?
+- Which project type is likely?
+
+If any of these are unknown, discovery is incomplete.
+
+---
+
+## 6. Stop Conditions
+
+AI must stop if any of these are missing:
+
+- project purpose
+- target user
+- MVP success condition
+
+AI may not continue to Project Type Selection until these are known.
+
+AI may not create or update these files as confirmed project specs until discovery is complete:
+
+- PROJECT_OVERVIEW.md
+- MVP_SPEC.md
+- FEATURE_SPEC.md
+- DATA_SPEC.md
+- UI_UX_SPEC.md
+- ARCHITECTURE.md
+- TEST_PLAN.md
+
+---
+
+## 7. Allowed Before Discovery
+
+Before discovery is complete, AI may only:
+
+- ask discovery questions
+- read existing files
+- create a minimal README if explicitly requested
+- report missing information
+
+AI must not spend a long time generating placeholder specifications.
+
+---
+
+## 8. Output Format
+
+After asking and receiving answers, AI should summarize:
 
 ```txt
+Project Name:
+-
+
 Project Idea:
 -
 
-Target User:
+Target Users:
 -
 
-MVP Goal:
+MVP Success Condition:
 -
 
-Likely Project Type:
+Target Platform:
 -
 
-Unclear Points:
+Technology Stack:
 -
+
+Out of Scope:
+-
+
+Discovery Status:
+Complete / Incomplete
 ```
 
 ---
 
-## 5. Generation Rule
+## 9. AI Instructions
 
-AI must not generate project-specific docs until the required discovery questions are answered.
+AI must not infer project purpose from repository name alone.
 
-If the project purpose is unclear, AI should stop and ask the user for the project purpose instead of creating documents with placeholder content.
+AI must not create PROJECT_OVERVIEW, MVP_SPEC, FEATURE_SPEC, DATA_SPEC, or UI_UX_SPEC before discovery is complete.
 
----
+AI should ask concise questions and wait for answers.
 
-## 6. AI Instructions
-
-AI must follow this order when starting a new project:
-
-1. Read `START.md`
-2. Read `docs/PROJECT_DISCOVERY.md`
-3. Ask the required discovery questions
-4. Summarize the discovered project idea
-5. Classify the project type
-6. Select templates
-7. Generate the minimum useful docs
-
-AI must not skip Project Discovery.
+If core information is missing, stopping is correct. Continuing with placeholder work is incorrect.
