@@ -110,7 +110,31 @@ Implementation
 
 ---
 
-## 7. Read Order After Discovery
+## 7. Implementation Phase Rule
+
+Implementation Phaseでは、実装を優先する。
+
+AI must follow these rules during Implementation Phase:
+
+1. 原則として新しい仕様書は追加しない。
+
+2. 実装中に仕様の不備や矛盾が判明した場合のみ、既存の仕様書を更新する。
+
+3. 新しい仕様書が必要だと判断した場合は、作成前に以下を説明すること。
+
+- 既存仕様書では不足する理由
+- 新しい仕様書が必要な理由
+- 既存仕様書へ追記できない理由
+
+4. 実装フェーズでは、コードが主となり、仕様書は実装内容に追従する。
+
+5. 仕様書のために実装を止めてはならない。
+
+6. 実装に影響しないアイデアや将来機能は、実装を止めずに Backlog や Roadmap へ記録する。
+
+---
+
+## 8. Read Order After Discovery
 
 After discovery is complete, read:
 
@@ -124,7 +148,7 @@ After discovery is complete, read:
 
 ---
 
-## 8. AI Must Not Do
+## 9. AI Must Not Do
 
 AI must not:
 
@@ -137,10 +161,12 @@ AI must not:
 - perform Implementation work while Current Phase is Discovery or Design
 - treat unanswered questions as answered
 - mix what the user said with what AI assumed
+- add new specification documents during Implementation Phase without explaining why existing docs are insufficient
+- stop implementation only to expand specifications unless a real implementation blocker exists
 
 ---
 
-## 9. Required Response Before Work
+## 10. Required Response Before Work
 
 Before creating docs, AI should report:
 
@@ -166,7 +192,7 @@ Next Question:
 
 ---
 
-## 10. Final Rule
+## 11. Final Rule
 
 If the project purpose, target user, and MVP success condition are unknown, stop and ask.
 
