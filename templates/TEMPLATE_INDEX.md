@@ -13,6 +13,9 @@
 | `project/START_HERE_TEMPLATE.md` | AIが最初に読む入口 | Required | すべてのプロジェクト |
 | `project/PROJECT_OVERVIEW_TEMPLATE.md` | プロジェクトの目的・価値・対象範囲 | Required | すべてのプロジェクト |
 | `project/MVP_SPEC_TEMPLATE.md` | MVPで作る範囲・作らない範囲 | Required | MVP開発 |
+| `project/CURRENT_SPEC_INDEX_TEMPLATE.md` | 最新仕様の入口 | Required | すべてのプロジェクト |
+| `project/PROJECT_STATE_TEMPLATE.md` | 現在フェーズ・実装状況・次タスク | Required | すべてのプロジェクト |
+| `project/CHANGELOG_TEMPLATE.md` | 変更履歴 | Required | すべてのプロジェクト |
 | `project/GLOSSARY_TEMPLATE.md` | 用語統一 | Recommended | 独自用語がある場合 |
 | `project/ROADMAP_TEMPLATE.md` | 将来機能・優先順位 | Recommended | MVP後も育てる場合 |
 
@@ -87,6 +90,9 @@
 project/START_HERE_TEMPLATE.md
 project/PROJECT_OVERVIEW_TEMPLATE.md
 project/MVP_SPEC_TEMPLATE.md
+project/CURRENT_SPEC_INDEX_TEMPLATE.md
+project/PROJECT_STATE_TEMPLATE.md
+project/CHANGELOG_TEMPLATE.md
 design/ARCHITECTURE_TEMPLATE.md
 design/DATA_SPEC_TEMPLATE.md
 design/UI_UX_SPEC_TEMPLATE.md
