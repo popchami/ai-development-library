@@ -134,7 +134,23 @@ AI must follow these rules during Implementation Phase:
 
 ---
 
-## 8. Read Order After Discovery
+## 8. Required Standards
+
+AI must follow these standards when applicable:
+
+```txt
+standards/STATE_SYNCHRONIZATION_RULE.md
+standards/IMPLEMENTATION_DESIGN_RULE.md
+standards/WORKSPACE_CONTINUITY_RULE.md
+```
+
+These standards must not be used to skip Discovery or add unnecessary documents.
+
+They exist to keep work safe, continuous, and maintainable.
+
+---
+
+## 9. Read Order After Discovery
 
 After discovery is complete, read:
 
@@ -148,7 +164,7 @@ After discovery is complete, read:
 
 ---
 
-## 9. AI Must Not Do
+## 10. AI Must Not Do
 
 AI must not:
 
@@ -166,7 +182,7 @@ AI must not:
 
 ---
 
-## 10. Required Response Before Work
+## 11. Required Response Before Work
 
 Before creating docs, AI should report:
 
@@ -192,7 +208,7 @@ Next Question:
 
 ---
 
-## 11. Final Rule
+## 12. Final Rule
 
 If the project purpose, target user, and MVP success condition are unknown, stop and ask.
 
