@@ -1,6 +1,6 @@
 # Project State Template
 
-This template defines the current phase and status of an AI-assisted development project.
+This template defines the current phase, implementation status, and next work of an AI-assisted development project.
 
 AI must check project state before starting work.
 
@@ -61,7 +61,37 @@ Done
 
 ---
 
-## 4. Blocked By
+## 4. Current Implementation Status
+
+This section describes only the current implementation state.
+
+Do not write new specifications here.
+
+### Implemented
+
+- <implemented item>
+
+### In Progress
+
+- <in progress item>
+
+### Not Started
+
+- <not started item>
+
+### Known Issues
+
+- <known issue>
+
+---
+
+## 5. Next Task
+
+<Next concrete task>
+
+---
+
+## 6. Blocked By
 
 | Blocker | Required Action |
 |---|---|
@@ -75,7 +105,7 @@ None
 
 ---
 
-## 5. Completed Phases
+## 7. Completed Phases
 
 - [ ] Discovery
 - [ ] Bootstrap
@@ -87,7 +117,7 @@ None
 
 ---
 
-## 6. Next Phase
+## 8. Next Phase
 
 ```txt
 Bootstrap
@@ -95,7 +125,19 @@ Bootstrap
 
 ---
 
-## 7. Phase Rules
+## 9. Important Decisions
+
+- <decision>
+
+---
+
+## 10. Open Questions
+
+- <question>
+
+---
+
+## 11. Phase Rules
 
 ### Discovery
 
@@ -115,6 +157,10 @@ AI may refine specifications, architecture, UI, data, and feature docs.
 
 AI may write or change code according to approved specs.
 
+During Implementation, AI should not add new specification documents by default.
+
+If implementation changes the actual behavior, AI must update the relevant state and history files.
+
 ### Testing
 
 AI may run or describe tests and fix issues found during verification.
@@ -129,7 +175,7 @@ AI may update handoff, known issues, and long-term improvement docs.
 
 ---
 
-## 8. AI Instructions
+## 12. AI Instructions
 
 AI must read this file before doing project work.
 
@@ -138,3 +184,7 @@ AI must not perform work from a later phase until the current phase is complete.
 If the current phase is Discovery, AI must not create implementation code.
 
 If the current phase is blocked, AI must stop and ask for the required information.
+
+This file replaces CURRENT_STATUS.md in ADeL projects.
+
+Current implementation status must be managed here.
