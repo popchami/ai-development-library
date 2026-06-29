@@ -86,10 +86,13 @@ PROJECT_OVERVIEW.md
 最初に埋めるべきファイル：
 
 1. START_HERE.md
-2. PROJECT_OVERVIEW.md
-3. MVP_SPEC.md
-4. AI_RULES.md
-5. HANDOFF.md
+2. CURRENT_SPEC_INDEX.md
+3. PROJECT_STATE.md
+4. PROJECT_OVERVIEW.md
+5. MVP_SPEC.md
+6. AI_RULES.md
+7. HANDOFF.md
+8. CHANGELOG.md
 
 ---
 
@@ -99,6 +102,7 @@ AIには以下のように依頼します。
 
 ```txt
 このリポジトリの docs/START_HERE.md を読んでください。
+次に CURRENT_SPEC_INDEX.md、PROJECT_STATE.md、HANDOFF.md、CHANGELOG.md を確認してください。
 その後、PROJECT_OVERVIEW.md と MVP_SPEC.md に従って、次にやるべき作業を整理してください。
 まだ実装はしないでください。
 ```
@@ -111,11 +115,14 @@ AIには以下のように依頼します。
 
 - [ ] プロジェクト種類が決まっている
 - [ ] 必要テンプレートが選ばれている
-- [ ] docs配下に仕様書が配置されている
+- [ ] docs配下に仕様書・状態管理ファイルが配置されている
+- [ ] CURRENT_SPEC_INDEX が配置されている
+- [ ] PROJECT_STATE が配置されている
 - [ ] PROJECT_OVERVIEW が埋まっている
 - [ ] MVP_SPEC が埋まっている
 - [ ] AI_RULES が配置されている
 - [ ] HANDOFF が作成されている
+- [ ] CHANGELOG が作成されている
 
 ---
 
@@ -126,4 +133,5 @@ AIは以下を守ること。
 - テンプレートを過剰に追加しない
 - プロジェクト種類を決めつけない
 - `_TEMPLATE` を外して対象プロジェクト用ファイルにする
-- 実装前に仕様書を優先して整える
+- 実装前に仕様書と状態管理ファイルを優先して整える
+- PROJECT_STATE を CURRENT_STATUS の代わりとして使う
