@@ -27,6 +27,7 @@ Before bootstrap, AI must read:
 ```txt
 standards/AI_PRINCIPLES.md
 docs/PROJECT_DISCOVERY.md
+OPERATIONS.md
 ```
 
 Then AI must ask the user the required discovery questions.
