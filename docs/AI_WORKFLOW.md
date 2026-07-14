@@ -42,10 +42,10 @@ Handoff
 
 | AI | Recommended Role |
 |---|---|
-| ChatGPT | 要件整理、仕様作成、レビュー、相談 |
-| Claude | 長文仕様レビュー、設計レビュー、文章整理 |
-| Codex | 実装、コード変更、修正 |
-| GitHub Copilot | コード補完、細かい修正、GitHub上の支援 |
+| チャット版Claude | 司令塔（作業分解・指示文作成） |
+| Claude Code | 実装 |
+| Codex | レビュー（codex-plugin-cc経由） |
+| agmsg | 休眠（指示があるまで使用しない） |
 
 ---
 
